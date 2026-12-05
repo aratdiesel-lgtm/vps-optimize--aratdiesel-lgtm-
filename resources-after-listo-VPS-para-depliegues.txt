@@ -1,0 +1,14 @@
+VPS bc-vps-706 - Estado posterior a optimizacion y reinicio: LISTO PARA DESPLIEGUES
+Servicios no esenciales desactivados/enmascarados: multipathd, apport, unattended-upgrades, snapd
+
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       107Mi       645Mi       3.0Mi       203Mi       708Mi
+Swap:             0B          0B          0B
+
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs            96M  980K   95M   1% /run
+/dev/vda1        25G  2.2G   22G   9% /
+tmpfs           479M     0  479M   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/vda15      105M  6.1M   99M   6% /boot/efi
+tmpfs            96M  4.0K   96M   1% /run/user/0
